@@ -31,11 +31,11 @@ While Sprint 1 was a productive start, there are definitely areas where I feel w
 **Better Documentation:** Although we documented our SDLC and other essential elements, there were times when I felt we could have added more detail. Clearer documentation on specific features and user stories would make it easier for new team members (or even ourselves) to pick up where we left off.
 Managing Expectations with Stakeholders: While we had good communication with the HR department, I think there could be more active engagement early on. For example, having them review the user stories and SDLC document before finalizing everything would ensure that we’re on the same page and can address any issues sooner rather than later.
 
-**Looking Forward**
+**Looking Forward:**
 As we head into Sprint 2, I’m excited to see the project evolve from a planning phase into actual development. I’m eager to dive deeper into building the core features of the application, especially the competency selection and proficiency indicators, which will play a central role in how the app is used by applicants and HR teams.
 I also look forward to continuing my role in contributing to user stories and assisting with the project management process. I’m particularly excited about the opportunity to apply the lessons learned in Sprint 1 to enhance our communication, streamline our workflow, and focus on delivering the best possible product.
 
-**Conclusion**
+**Conclusion:**
 Sprint 1 has been a rewarding learning experience, and I’m proud of the progress we’ve made as a team. We’ve laid a solid foundation for the rest of the project, and I’m looking forward to what lies ahead. By applying the lessons we’ve learned and continuously improving our processes, I’m confident that we’ll deliver an application that makes a real difference for the HR teams.
 
 
