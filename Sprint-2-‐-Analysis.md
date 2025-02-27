@@ -1,4 +1,4 @@
-**Sprint 2 Overview & Goals: HR Project and Medallion Theater Case Study**
+# **Sprint 2 Overview & Goals: HR Project and Medallion Theater Case Study**
 
 As I wrap up Sprint 2, I’m feeling pretty good about the progress we’ve made. This sprint was all about refining our project scope, setting up the technical foundation, and working through a detailed case study. Our team focused on two main areas: the HR project and the Medallion Theater Ticketing System case study. Both of these have been key to ensuring we're on track for future development.
 
