@@ -3,7 +3,8 @@ Sprint 3 is a crucial phase in the development of the MVC application. After two
 
 ## My Contributions to the Team
  In Sprint 3, my role focused on implementing key foundational features for the project, particularly around user authentication, as well as supporting the team with project management tasks. Here’s a breakdown of my contributions:
-Authentication Setup: I implemented the login and registration functionality for the application. Authentication had not been set up initially when the MVC app was created, so I focused on establishing a secure authentication system, allowing users to register and log in to the platform. While roles were not yet defined, the login and registration processes are fully functional.
+
+### Authentication Setup: I implemented the login and registration functionality for the application. Authentication had not been set up initially when the MVC app was created, so I focused on establishing a secure authentication system, allowing users to register and log in to the platform. While roles were not yet defined, the login and registration processes are fully functional.
 
 ### Trello Board Setup: I organized and set up the Sprint 4 Trello board to track tasks and user stories, ensuring smooth collaboration and clear visibility of upcoming work for the team.
 
